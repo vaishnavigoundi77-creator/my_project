@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engage with Readers</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .section {
+      background-color: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .section h2 {
+      color: #17252a;
+      border-bottom: 2px solid #3aafa9;
+      padding-bottom: 8px;
+      margin-bottom: 15px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .social-icons a {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background-color 0.3s;
+    }
+
+    .social-icons a:hover {
+      background-color: #3aafa9;
+    }
+
+    .comment-section {
+      margin-top: 20px;
+    }
+
+    .comment {
+      background-color: #f0f0f0;
+      padding: 12px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .admin-reply {
+      margin-left: 20px;
+      background-color: #e6f7f5;
+      border-left: 3px solid #3aafa9;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .comment-form input,
+    .comment-form textarea,
+    .newsletter-form input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    .comment-form button,
+    .newsletter-form button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 150px;
+      font-size: 1em;
+    }
+
+    .comment-form button:hover,
+    .newsletter-form button:hover {
+      background-color: #3aafa9;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .social-icons {
+        flex-direction: column;
+      }
+
+      .comment-form button,
+      .newsletter-form button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Engage with Our Travel Community</h1>
+    <p>Connect, comment, and share your thoughts – let’s keep the conversation going</p>
+  </header>
+
+  <div class="container">
+
+    <div class="section">
+      <h2>Join the Conversation</h2>
+      <p>We value your thoughts and experiences. Share comments about our articles and interact with others in the community.</p>
+
+      <div class="comment-section">
+        <div class="comment">
+          <strong>Anita:</strong> I loved reading the article about Kudla’s local cuisine. Can you share more seafood recipes?
+          <div class="admin-reply">
+            <strong>Admin:</strong> Thanks for your feedback, Anita! Yes, a new post about traditional Mangalorean seafood dishes is coming next week. Stay tuned!
+          </div>
+        </div>
+
+        <div class="comment">
+          <strong>Rahul:</strong> The travel tips were super helpful! Do you offer newsletters for regular updates?
+          <div class="admin-reply">
+            <strong>Admin:</strong> We sure do, Rahul! You can subscribe below to receive monthly travel highlights and featured guides.
+          </div>
+        </div>
+
+        <form class="comment-form">
+          <input type="text" placeholder="Your Name" required />
+          <textarea rows="4" placeholder="Write your comment here..." required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Share with Friends</h2>
+      <p>Help others discover travel inspiration by sharing our content on social media.</p>
+      <div class="social-icons">
+        <a href="#">Share on Facebook</a>
+        <a href="#">Tweet on X</a>
+        <a href="#">Share on Instagram</a>
+        <a href="#">Send via Email</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>Subscribe to receive the latest travel stories, destination tips, and cultural insights directly in your inbox every month.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Travel Connect | Built with curiosity and community spirit</p>
+  </footer>
+
+</body>
+</html>

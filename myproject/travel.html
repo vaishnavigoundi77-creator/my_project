@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Stories</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .story {
+      background-color: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 25px;
+    }
+
+    .story h2 {
+      color: #17252a;
+    }
+
+    .story .meta {
+      font-size: 0.9em;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .story img {
+      width: 100%;
+      border-radius: 6px;
+      margin: 10px 0;
+    }
+
+    .story p {
+      line-height: 1.6;
+    }
+
+    .share-form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .share-form h3 {
+      color: #2b7a78;
+      margin-bottom: 15px;
+    }
+
+    .share-form form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .share-form input,
+    .share-form textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    .share-form button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 180px;
+      font-size: 1em;
+    }
+
+    .share-form button:hover {
+      background-color: #3aafa9;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .share-form button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Travel Stories from Kudla</h1>
+    <p>Share your adventures, experiences, and unforgettable journeys</p>
+  </header>
+
+  <div class="container">
+
+    <div class="story">
+      <h2>Exploring Kudla’s Coastal Charm</h2>
+      <p class="meta">By Ramesh Shetty | Published on October 28, 2025</p>
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Kudla beach" />
+      <p>Kudla, known for its serene beaches and friendly locals, offers an experience that beautifully blends culture, cuisine, and nature. Walking along the Panambur Beach during sunset felt magical — fishermen returning with their catch, children playing football, and the aroma of spicy seafood wafting through the air.</p>
+      <p>Unlike other tourist-heavy spots, Kudla’s authenticity truly shines through its people. I spent an evening with a local family who taught me how to make the perfect fish curry — a moment that made me appreciate the warmth of this coastal community even more.</p>
+    </div>
+
+    <div class="story">
+      <h2>An Evening of Yakshagana in Kudla</h2>
+      <p class="meta">By Priya Rao | Published on November 3, 2025</p>
+      <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2" alt="Yakshagana performance" />
+      <p>Witnessing a Yakshagana performance in Kudla was one of the most mesmerizing cultural experiences of my life. The vibrant costumes, spirited dances, and powerful music all came together to bring ancient stories to life. The depth of emotion and storytelling made me realize how rich and preserved the local traditions are.</p>
+      <p>It was unforgettable — sitting under the stars, watching the performers express mythology through their art, made me feel deeply connected to the region’s history and soul.</p>
+    </div>
+
+    <div class="share-form">
+      <h3>Share Your Travel Story</h3>
+      <p>Have a memorable experience from Kudla? Write it down and let others feel your journey!</p>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="text" placeholder="Story Title" required />
+        <textarea rows="6" placeholder="Write your story here..." required></textarea>
+        <input type="text" placeholder="Add Image URL (optional)" />
+        <button type="submit">Submit Story</button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Kudla Travel Stories | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

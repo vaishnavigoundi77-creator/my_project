@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Content Management Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .actions h2 {
+      color: #17252a;
+      margin: 0;
+    }
+
+    .actions button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    .actions button:hover {
+      background-color: #3aafa9;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    table th, table td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      background-color: #2b7a78;
+      color: white;
+    }
+
+    table tbody tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .category-badge {
+      display: inline-block;
+      background-color: #e0f7f5;
+      color: #2b7a78;
+      font-size: 0.9em;
+      border-radius: 4px;
+      padding: 4px 8px;
+    }
+
+    .action-buttons button {
+      margin-right: 6px;
+      background-color: #3aafa9;
+      border: none;
+      border-radius: 4px;
+      color: white;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    .action-buttons .delete {
+      background-color: #e74c3c;
+    }
+
+    .action-buttons button:hover {
+      opacity: 0.9;
+    }
+
+    .content-form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .content-form h3 {
+      color: #2b7a78;
+      margin-bottom: 10px;
+    }
+
+    .content-form form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .content-form input,
+    .content-form textarea,
+    .content-form select {
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+      width: 100%;
+    }
+
+    .content-form button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      max-width: 200px;
+      margin-top: 10px;
+    }
+
+    .content-form button:hover {
+      background-color: #3aafa9;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .actions {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .actions button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Content Management Dashboard</h1>
+    <p>Manage travel articles, blog posts, and categorized content efficiently</p>
+  </header>
+
+  <div class="container">
+
+    <div class="actions">
+      <h2>All Posts</h2>
+      <button>Add New Post</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Author</th>
+          <th>Category</th>
+          <th>Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#001</td>
+          <td>Exploring Kudla’s Coastal Charm</td>
+          <td>Ramesh Shetty</td>
+          <td><span class="category-badge">Adventure</span></td>
+          <td>Nov 10, 2025</td>
+          <td>Published</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>#002</td>
+          <td>Local Food Trails in Mangalore</td>
+          <td>Priya Rao</td>
+          <td><span class="category-badge">Cuisine</span></td>
+          <td>Nov 8, 2025</td>
+          <td>Draft</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>#003</td>
+          <td>Cultural Insights: A Day at Kudroli Temple</td>
+          <td>Admin</td>
+          <td><span class="category-badge">Culture</span></td>
+          <td>Nov 7, 2025</td>
+          <td>Published</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="content-form">
+      <h3>Add / Edit Post</h3>
+      <form>
+        <input type="text" placeholder="Post Title" required />
+        <input type="text" placeholder="Author Name" required />
+        <select required>
+          <option value="">Select Category</option>
+          <option>Adventure</option>
+          <option>Culture</option>
+          <option>Cuisine</option>
+          <option>Nature</option>
+        </select>
+        <textarea rows="6" placeholder="Enter post content here..." required></textarea>
+        <button type="submit">Save Post</button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Travel Content Management | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

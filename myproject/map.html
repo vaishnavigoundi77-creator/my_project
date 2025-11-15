@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Maps</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .map-section {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+      margin-bottom: 30px;
+      padding: 20px;
+    }
+
+    .map-section h2 {
+      color: #17252a;
+      margin-bottom: 10px;
+    }
+
+    .map-section p {
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 400px;
+      border: 0;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+
+    .location-info {
+      margin-top: 15px;
+      padding: 10px 15px;
+      background-color: #f0f0f0;
+      border-left: 4px solid #3aafa9;
+      border-radius: 4px;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .map-frame {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>World Travel Maps</h1>
+    <p>Find location details of our favorite destinations around the globe</p>
+  </header>
+
+  <div class="container">
+
+    <div class="map-section">
+      <h2>Paris, France</h2>
+      <p>Known as the City of Light, Paris is filled with iconic landmarks like the Eiffel Tower, the Louvre Museum, and the Seine River. Explore its romantic streets and historical beauty with the map below.</p>
+      <iframe 
+        class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9994320468975!2d2.29229261567494!3d48.85837007928709!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fc7e5a6e3d9%3A0x2e07a62dea6dfb0b!2sEiffel%20Tower!5e0!3m2!1sen!2sin!4v1703900000000!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+      <div class="location-info">
+        <h3>Location Info</h3>
+        <p><strong>Best Time to Visit:</strong> April to June or September to October</p>
+        <p><strong>Nearby Attractions:</strong> Louvre Museum, Notre-Dame Cathedral, Champs-Élysées</p>
+      </div>
+    </div>
+
+    <div class="map-section">
+      <h2>Kyoto, Japan</h2>
+      <p>Kyoto, the cultural heart of Japan, is home to ancient temples, tranquil gardens, and traditional geisha districts. This map highlights key landmarks and tourist sites worth visiting.</p>
+      <iframe 
+        class="map-frame" 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26160.764864676327!2d135.75277803876033!3d35.01156343403792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108d4cb54cdc3%3A0x64c6137559fc738!2sKyoto%2C%20Japan!5e0!3m2!1sen!2sin!4v1703900011224!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+      <div class="location-info">
+        <h3>Location Info</h3>
+        <p><strong>Best Time to Visit:</strong> March-April (Cherry Blossom Season), October-November (Autumn Colors)</p>
+        <p><strong>Must-See Sights:</strong> Fushimi Inari Shrine, Kinkaku-ji, Arashiyama Bamboo Grove</p>
+      </div>
+    </div>
+
+    <div class="map-section">
+      <h2>New York City, USA</h2>
+      <p>As one of the world's most vibrant cities, New York offers endless attractions, from Central Park and Times Square to Broadway theatres. The map below helps plan your urban adventure.</p>
+      <iframe 
+        class="map-frame" 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24155.431997459755!2d-74.0103086851362!3d40.712728104832835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a31696d44cf%3A0x6fdb23f2d7c156bf!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sin!4v1703900023456!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+      <div class="location-info">
+        <h3>Location Info</h3>
+        <p><strong>Best Time to Visit:</strong> April-June and September-November</p>
+        <p><strong>Top Attractions:</strong> Statue of Liberty, Central Park, Times Square</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Travel Explorer | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

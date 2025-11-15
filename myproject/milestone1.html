@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namma Kudla - Travel Blog</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background: #fbfcfd;
+            color: #263238;
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        header {
+            background: #203040;
+            color: #fff;
+            padding: 16px 0;
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 1.8em;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 32px;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffac15;
+        }
+        .banner {
+            background: linear-gradient(rgba(32,48,64,0.7), rgba(32,48,64,0.7)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1050&q=80') center/cover;
+            color: #fff;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .banner h1 {
+            font-size: 2.6em;
+            margin-bottom: 12px;
+        }
+        .banner p {
+            font-size: 1.1em;
+            margin-bottom: 22px;
+        }
+        .cta-btn {
+            padding: 12px 28px;
+            background: #ffac15;
+            color: #203040;
+            border: none;
+            border-radius: 28px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.2s;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .cta-btn:hover {
+            background: #fdba48;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            margin: 38px 0;
+        }
+        .featured-posts .posts-grid {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .featured-posts article {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 2px 12px rgba(32,48,64,0.09);
+            overflow: hidden;
+            flex: 1 1 240px;
+            min-width: 240px;
+        }
+        .featured-posts img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+        .featured-posts h3 {
+            margin: 12px 0 4px;
+        }
+        .featured-posts p {
+            font-size: 1em;
+            margin-bottom: 10px;
+            padding: 0 12px;
+        }
+        .featured-posts a {
+            color: #ffac15;
+            text-decoration: underline;
+            padding: 0 12px 10px;
+            display: block;
+        }
+        .popular-destinations .destinations-grid {
+            display: flex;
+            gap: 28px;
+            justify-content: space-between;
+        }
+        .popular-destinations div {
+            text-align: center;
+        }
+        .popular-destinations img {
+            width: 85px;
+            height: 85px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #ffac15;
+            margin-bottom: 8px;
+        }
+        .popular-destinations span {
+            display: block;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+        .recent-posts ul {
+            padding: 0;
+            list-style: none;
+        }
+        .recent-posts li {
+            margin: 10px 0;
+        }
+        .recent-posts a {
+            color: #203040;
+            font-weight: 500;
+            text-decoration: none;
+        }
+        .recent-posts a:hover {
+            color: #ffac15;
+        }
+        .recent-posts span {
+            color: #6d7182;
+            font-size: 0.9em;
+            margin-left: 8px;
+        }
+        .popular-categories .categories-list {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .popular-categories span {
+            background: #e3f2fd;
+            color: #144268;
+            border-radius: 12px;
+            padding: 6px 20px;
+            font-size: 1em;
+            font-weight: bold;
+        }
+        .newsletter {
+            background: #f8fafc;
+            text-align: center;
+            padding: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 1px 6px rgba(32,48,64,0.07);
+            margin-top: 24px;
+        }
+        .newsletter form {
+            margin-top: 14px;
+        }
+        .newsletter input[type="email"] {
+            padding: 10px 16px;
+            border: 1px solid #203040;
+            border-radius: 20px;
+            outline: none;
+            font-size: 1em;
+            margin-right: 10px;
+        }
+        .newsletter button {
+            padding: 10px 24px;
+            background: #ffac15;
+            color: #fff;
+            border: none;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .newsletter button:hover {
+            background: #fdba48;
+        }
+        footer {
+            background: #203040;
+            color: #fff;
+            text-align: center;
+            padding: 16px 0;
+            margin-top: 40px;
+            font-size: 0.95em;
+        }
+        @media (max-width: 900px) {
+            .featured-posts .posts-grid, .popular-destinations .destinations-grid {
+                flex-direction: column;
+                gap: 16px;
+            }
+            .main-content {
+                gap: 26px;
+            }
+        }
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .banner h1 {
+                font-size: 1.5em;
+            }
+            .newsletter, .featured-posts article, .popular-destinations div, .main-content {
+                padding: 0 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Namma Kudla</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner Section -->
+    <section class="banner">
+        <div class="container">
+            <h1>Welcome to Namma Kudla</h1>
+            <p>
+                Explore the soul of Kudla—its vibrant culture, fascinating heritage, stunning landscapes, and culinary delights. Get inspired, share your journeys, and discover hidden gems with us!
+            </p>
+            <a href="#" class="cta-btn">Read Featured Stories</a>
+        </div>
+    </section>
+
+    <!-- Featured and Popular Sections -->
+    <main>
+        <div class="container main-content">
+
+            <!-- Featured Blog Posts -->
+            <section class="featured-posts">
+                <h2>Featured Posts</h2>
+                <div class="posts-grid">
+                    <article>
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Kudla Beach">
+                        <h3>Sunset Magic at Kudla Beach</h3>
+                        <p>Experience the serenity of beaches, golden sands and mesmerizing sunsets.</p>
+                        <a href="#">Read More</a>
+                    </article>
+                    <article>
+                        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Local Temple">
+                        <h3>Historic Temples of Kudla</h3>
+                        <p>Discover ancient temples and the city’s rich historical tapestry.</p>
+                        <a href="#">Read More</a>
+                    </article>
+                    <article>
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Local Cuisine">
+                        <h3>Tasting Kudla: Food Trail</h3>
+                        <p>Savor must-try local flavors and unique coastal dishes.</p>
+                        <a href="#">Read More</a>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Popular Destinations -->
+            <section class="popular-destinations">
+                <h2>Popular Destinations</h2>
+                <div class="destinations-grid">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1424746219973-8fe3bd07d8e3?auto=format&fit=crop&w=400&q=80" alt="Backwaters">
+                        <span>Backwaters</span>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=400&q=80" alt="Bazaar">
+                        <span>Colourful Bazaar</span>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=400&q=80" alt="Hills">
+                        <span>Hill Stations</span>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1493550499381-c90a71636e41?auto=format&fit=crop&w=400&q=80" alt="Beach">
+                        <span>Secluded Beaches</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Posts -->
+            <section class="recent-posts">
+                <h2>Recent Updates</h2>
+                <ul>
+                    <li><a href="#">A Guide to Kudla’s Monsoon Treks</a> <span>November 2025</span></li>
+                    <li><a href="#">Cultural Festivals You Can’t Miss</a> <span>October 2025</span></li>
+                    <li><a href="#">Local Handicrafts and Shopping Spots</a> <span>September 2025</span></li>
+                </ul>
+            </section>
+
+            <!-- Popular Categories -->
+            <section class="popular-categories">
+                <h2>Popular Categories</h2>
+                <div class="categories-list">
+                    <span>Beaches</span>
+                    <span>Cuisine</span>
+                    <span>Heritage</span>
+                    <span>Festivals</span>
+                    <span>Adventure</span>
+                    <span>Culture</span>
+                </div>
+            </section>
+
+            <!-- Newsletter Subscription -->
+            <section class="newsletter">
+                <h2>Subscribe for Updates</h2>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Namma Kudla. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

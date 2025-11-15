@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search and Filter Posts</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    .search-filter-section {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+    }
+
+    .search-filter-section h2 {
+      color: #17252a;
+      margin-bottom: 15px;
+    }
+
+    form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      align-items: center;
+    }
+
+    input[type="text"], select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      width: 220px;
+      font-size: 1em;
+    }
+
+    button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+
+    button:hover {
+      background-color: #3aafa9;
+    }
+
+    .post-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .post {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+      padding: 15px;
+    }
+
+    .post img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .post h3 {
+      margin-top: 0;
+      color: #2b7a78;
+    }
+
+    .post p {
+      font-size: 0.95em;
+      line-height: 1.6;
+    }
+
+    .post .category, .post .tag {
+      display: inline-block;
+      font-size: 0.9em;
+      background-color: #e0f7f5;
+      color: #2b7a78;
+      padding: 3px 8px;
+      border-radius: 3px;
+      margin-right: 5px;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      form {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      input[type="text"], select {
+        width: 100%;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Search and Filter</h1>
+    <p>Find your next travel inspiration quickly and easily</p>
+  </header>
+
+  <div class="container">
+
+    <div class="search-filter-section">
+      <h2>Search and Filter Options</h2>
+      <form>
+        <input type="text" placeholder="Search by keywords..." />
+        <select>
+          <option value="">Filter by Category</option>
+          <option value="adventure">Adventure</option>
+          <option value="culture">Culture</option>
+          <option value="food">Cuisine</option>
+          <option value="nature">Nature</option>
+        </select>
+        <select>
+          <option value="">Filter by Tag</option>
+          <option value="mountains">Mountains</option>
+          <option value="beaches">Beaches</option>
+          <option value="cityscapes">Cityscapes</option>
+          <option value="history">History</option>
+        </select>
+        <select>
+          <option value="">Filter by Destination</option>
+          <option value="europe">Europe</option>
+          <option value="asia">Asia</option>
+          <option value="americas">Americas</option>
+          <option value="africa">Africa</option>
+        </select>
+        <button type="submit">Apply Filters</button>
+      </form>
+    </div>
+
+    <div class="post-list">
+
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Beach at sunset">
+        <h3>Discovering Thailand’s Secret Beaches</h3>
+        <span class="category">Adventure</span>
+        <span class="tag">Beaches</span>
+        <p>Explore hidden coves and tranquil islands that make Thailand one of the most beloved destinations for beach lovers and adventurers alike.</p>
+      </div>
+
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1582738411254-c0186f1bda9d" alt="Street food in Vietnam">
+        <h3>Tasting Vietnam: A Journey Through Street Food</h3>
+        <span class="category">Cuisine</span>
+        <span class="tag">Food</span>
+        <p>From Pho to Banh Mi, this culinary adventure takes you through Vietnam’s bustling street markets, filled with irresistible aromas and flavors.</p>
+      </div>
+
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1589296196662-961b943f4605" alt="European village">
+        <h3>European Charm: Exploring Hidden Villages</h3>
+        <span class="category">Culture</span>
+        <span class="tag">History</span>
+        <p>Step away from city crowds and discover Europe's enchanting rural landscapes and centuries-old traditions in lesser-known destinations.</p>
+      </div>
+
+      <div class="post">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Mountain view">
+        <h3>Hiking the Swiss Alps: Top Trails for Beginners</h3>
+        <span class="category">Adventure</span>
+        <span class="tag">Mountains</span>
+        <p>Find the most scenic and accessible hiking routes for first-time visitors looking to experience the grandeur of the Alps.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Travel Explorer | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

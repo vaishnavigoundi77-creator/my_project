@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Overview</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .metric-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .metric-card h2 {
+      color: #2b7a78;
+      margin: 0;
+    }
+
+    .metric-card p {
+      font-size: 1.2em;
+      color: #555;
+    }
+
+    .charts {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .charts h3 {
+      color: #17252a;
+      border-bottom: 2px solid #3aafa9;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+
+    .bar-chart {
+      margin: 15px 0;
+    }
+
+    .bar {
+      background-color: #e0f7f5;
+      border-radius: 4px;
+      margin: 8px 0;
+      position: relative;
+      overflow: hidden;
+      height: 28px;
+    }
+
+    .bar span {
+      background-color: #2b7a78;
+      display: block;
+      height: 100%;
+      color: white;
+      text-align: right;
+      padding-right: 10px;
+      line-height: 28px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    .table-section {
+      background-color: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .table-section h3 {
+      color: #17252a;
+      border-bottom: 2px solid #3aafa9;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table th, table td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      background-color: #2b7a78;
+      color: white;
+    }
+
+    table tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dashboard Overview</h1>
+    <p>Monitor community performance and recent activities at a glance</p>
+  </header>
+
+  <div class="container">
+
+    <div class="metrics">
+      <div class="metric-card">
+        <h2>1,250</h2>
+        <p>Total Users</p>
+      </div>
+      <div class="metric-card">
+        <h2>312</h2>
+        <p>Blog Posts</p>
+      </div>
+      <div class="metric-card">
+        <h2>87</h2>
+        <p>Active Guides</p>
+      </div>
+      <div class="metric-card">
+        <h2>475</h2>
+        <p>Comments Posted</p>
+      </div>
+    </div>
+
+    <div class="charts">
+      <h3>Activity Summary</h3>
+
+      <div class="bar-chart">
+        <p>User Engagement</p>
+        <div class="bar">
+          <span style="width: 80%;">80%</span>
+        </div>
+      </div>
+
+      <div class="bar-chart">
+        <p>Post Submissions</p>
+        <div class="bar">
+          <span style="width: 65%;">65%</span>
+        </div>
+      </div>
+
+      <div class="bar-chart">
+        <p>Guide Responses</p>
+        <div class="bar">
+          <span style="width: 55%;">55%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-section">
+      <h3>Recent Activities</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Activity</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Priya Rao</td>
+            <td>Added a new travel story: “Kudla Sunset Memories”</td>
+            <td>Nov 14, 2025</td>
+          </tr>
+          <tr>
+            <td>Ramesh Shetty</td>
+            <td>Commented on: “Exploring Coastal Adventures”</td>
+            <td>Nov 13, 2025</td>
+          </tr>
+          <tr>
+            <td>Sarah Lee</td>
+            <td>Updated guide profile for Japan section</td>
+            <td>Nov 11, 2025</td>
+          </tr>
+          <tr>
+            <td>Admin</td>
+            <td>Responded to user feedback on travel guides</td>
+            <td>Nov 10, 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Travel Insights Dashboard | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

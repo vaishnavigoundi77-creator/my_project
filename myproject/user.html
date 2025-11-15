@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Management Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .actions h2 {
+      color: #17252a;
+      margin: 0;
+    }
+
+    .actions button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    .actions button:hover {
+      background-color: #3aafa9;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    table th, table td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      background-color: #2b7a78;
+      color: white;
+    }
+
+    table tbody tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .role {
+      display: inline-block;
+      padding: 5px 8px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: white;
+    }
+
+    .role.visitor {
+      background-color: #999;
+    }
+    .role.blogger {
+      background-color: #3aafa9;
+    }
+    .role.guide {
+      background-color: #f4b400;
+    }
+    .role.admin {
+      background-color: #2b7a78;
+    }
+
+    .action-buttons button {
+      margin-right: 6px;
+      background-color: #3aafa9;
+      border: none;
+      border-radius: 4px;
+      color: white;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    .action-buttons .delete {
+      background-color: #e74c3c;
+    }
+
+    .action-buttons button:hover {
+      opacity: 0.9;
+    }
+
+    .user-form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .user-form h3 {
+      color: #2b7a78;
+      margin-bottom: 10px;
+    }
+
+    .user-form form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .user-form input, .user-form select {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .user-form button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .user-form button:hover {
+      background-color: #3aafa9;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .actions {
+        flex-direction: column;
+        align-items: start;
+      }
+      .user-form form {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>User Management</h1>
+    <p>Manage all users, roles, and permissions from this dashboard</p>
+  </header>
+
+  <div class="container">
+
+    <div class="actions">
+      <h2>Registered Users</h2>
+      <button>Add New User</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Full Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#001</td>
+          <td>Priya Rao</td>
+          <td>priya@example.com</td>
+          <td><span class="role blogger">Blogger</span></td>
+          <td>Active</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>#002</td>
+          <td>Ramesh Shetty</td>
+          <td>ramesh@example.com</td>
+          <td><span class="role visitor">Visitor</span></td>
+          <td>Active</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>#003</td>
+          <td>Emily Summers</td>
+          <td>emily@example.com</td>
+          <td><span class="role guide">Guide</span></td>
+          <td>Active</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>#004</td>
+          <td>Admin</td>
+          <td>admin@site.com</td>
+          <td><span class="role admin">Admin</span></td>
+          <td>Active</td>
+          <td class="action-buttons">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="user-form">
+      <h3>Add / Edit User</h3>
+      <form>
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <select required>
+          <option value="">Select Role</option>
+          <option value="visitor">Visitor</option>
+          <option value="blogger">Blogger</option>
+          <option value="guide">Guide</option>
+          <option value="admin">Admin</option>
+        </select>
+        <input type="password" placeholder="Password" required />
+        <button type="submit">Save User</button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 User Management System | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

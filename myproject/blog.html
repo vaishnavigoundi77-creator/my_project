@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Blog</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2b7a78;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 20px auto;
+      gap: 20px;
+      padding: 0 15px;
+    }
+
+    main {
+      flex: 3;
+      background-color: white;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    aside {
+      flex: 1;
+      background-color: white;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    article img, article video {
+      max-width: 100%;
+      border-radius: 5px;
+      margin: 10px 0;
+    }
+
+    article h2 {
+      color: #17252a;
+    }
+
+    .meta {
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    .sidebar-section {
+      margin-bottom: 20px;
+    }
+
+    .sidebar-section h3 {
+      border-bottom: 2px solid #2b7a78;
+      padding-bottom: 5px;
+      color: #17252a;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    .comment-section {
+      margin-top: 40px;
+    }
+
+    .comment-section h3 {
+      margin-bottom: 10px;
+      color: #17252a;
+    }
+
+    .comment {
+      background-color: #f0f0f0;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 3px;
+    }
+
+    .comment-form input, .comment-form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      font-size: 1em;
+    }
+
+    .comment-form button {
+      background-color: #2b7a78;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .comment-form button:hover {
+      background-color: #3aafa9;
+    }
+
+    footer {
+      background-color: #17252a;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Wanderlust Diaries</h1>
+    <p>Exploring the world, one journey at a time</p>
+  </header>
+
+  <div class="container">
+    <main>
+      <article>
+        <h2>Adventures in the Swiss Alps</h2>
+        <p class="meta">By Jane Doe | Published on November 10, 2025 | Category: Europe</p>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Swiss Alps">
+        <p>
+          The Swiss Alps are a breathtaking destination for hikers, skiers, and nature lovers alike. The crisp mountain air, crystal-clear lakes, and panoramic views create a paradise unlike any other.
+        </p>
+        <video controls>
+          <source src="your-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>
+          Whether you're enjoying hot chocolate in a cozy lodge or trekking through snow-covered trails, every moment in the Alps feels magical.
+        </p>
+        <div id="map" style="height: 300px; background-color: #eee; text-align:center; line-height:300px;">
+          [Map Placeholder]
+        </div>
+      </article>
+
+      <div class="comment-section">
+        <h3>Comments</h3>
+        <div class="comment">
+          <strong>Anna:</strong> This makes me want to pack my bags and go right now!
+        </div>
+        <div class="comment">
+          <strong>Mark:</strong> Beautiful photos! Thanks for sharing your experience.
+        </div>
+
+        <form class="comment-form">
+          <input type="text" placeholder="Your Name" required>
+          <textarea rows="4" placeholder="Leave a comment..." required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+      </div>
+    </main>
+
+    <aside>
+      <div class="sidebar-section">
+        <h3>Categories</h3>
+        <ul>
+          <li>Europe</li>
+          <li>Asia</li>
+          <li>Americas</li>
+          <li>Adventure</li>
+          <li>Beach Vacations</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Tags</h3>
+        <ul>
+          <li>#Travel</li>
+          <li>#Mountains</li>
+          <li>#Photography</li>
+          <li>#Nature</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Recent Posts</h3>
+        <ul>
+          <li>Discovering Bali</li>
+          <li>A Weekend in Paris</li>
+          <li>Road Trip through California</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Wanderlust Diaries | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
+
